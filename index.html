@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OSAMA AI LAB</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:#080d18;
+  color:#eef3ff;
+  font-family:Arial,sans-serif;
+  line-height:1.7;
+}
+header{
+  padding:20px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:1px solid #1e2a40;
+}
+.logo{font-size:23px;font-weight:bold;color:#55aaff}
+nav a{
+  color:#b8c6dd;
+  text-decoration:none;
+  margin:0 10px;
+  font-size:14px;
+}
+.hero{
+  text-align:center;
+  padding:75px 20px 55px;
+  background:radial-gradient(ellipse at top,#15365c,#080d18 70%);
+}
+.tag{
+  color:#59b5ff;
+  border:1px solid #24517c;
+  padding:6px 15px;
+  border-radius:30px;
+  font-size:13px;
+}
+h1{font-size:42px;margin:25px 0 12px}
+h1 span{color:#55aaff}
+.hero p{color:#aab8ce;max-width:600px;margin:0 auto 25px}
+.btn{
+  display:inline-block;
+  background:#1686e8;
+  color:white;
+  padding:12px 25px;
+  border-radius:9px;
+  text-decoration:none;
+  border:0;
+  cursor:pointer;
+  font-size:15px;
+}
+section{padding:45px 7%}
+.section-title{text-align:center;margin-bottom:30px}
+.section-title h2{font-size:27px}
+.section-title p{color:#91a2bc}
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:18px;
+}
+.card{
+  background:#101a2b;
+  border:1px solid #23334d;
+  padding:23px;
+  border-radius:15px;
+  transition:.2s;
+}
+.card:hover{border-color:#369fff;transform:translateY(-3px)}
+.icon{font-size:30px}
+.card h3{margin:10px 0;color:#70baff}
+.card p{color:#aab8ce;font-size:14px}
+.card a{color:#58aaff;text-decoration:none;display:inline-block;margin-top:12px}
+.lab{
+  max-width:650px;
+  margin:auto;
+  background:#101a2b;
+  border:1px solid #263b58;
+  padding:25px;
+  border-radius:15px;
+}
+input{
+  width:100%;
+  padding:13px;
+  margin:15px 0;
+  background:#080d18;
+  border:1px solid #304968;
+  color:white;
+  border-radius:8px;
+}
+#result{margin-top:15px;color:#75c5ff}
+footer{
+  text-align:center;
+  padding:25px;
+  color:#8292aa;
+  border-top:1px solid #1e2a40;
+  font-size:13px;
+}
+@media(max-width:600px){
+  h1{font-size:30px}
+  nav{display:none}
+  header{padding:17px 5%}
+  section{padding:35px 5%}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">OSAMA AI LAB</div>
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#tools">الأدوات</a>
+    <a href="#security">الأمان</a>
+    <a href="#about">حول</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <span class="tag">AI • WEB DEVELOPMENT • SECURITY</span>
+  <h1>مرحباً بك في <span>OSAMA AI LAB</span></h1>
+  <p>
+    مختبر ذكي لتطوير مواقع الويب، كتابة الأكواد،
+    تحليل الأخطاء ومراجعة أمان التطبيقات.
+  </p>
+  <a href="#tools" class="btn">اكتشف الأدوات</a>
+</div>
+
+<section id="tools">
+  <div class="section-title">
+    <h2>مختبر الأدوات</h2>
+    <p>أدوات تساعدك في بناء مشاريعك البرمجية</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="icon">🌐</div>
+      <h3>تصميم المواقع</h3>
+      <p>إنشاء واجهات احترافية باستخدام HTML وCSS وJavaScript.</p>
+      <a href="https://lovable.dev/">فتح Lovable ↗</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">🤖</div>
+      <h3>مساعد البرمجة</h3>
+      <p>المساعدة في كتابة الأكواد وشرحها وتحسينها.</p>
+      <a href="https://chatgpt.com/">فتح ChatGPT ↗</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">🔍</div>
+      <h3>تحليل الكود</h3>
+      <p>مراجعة الشيفرة البرمجية واكتشاف الأخطاء والمشكلات الأمنية.</p>
+      <a href="https://semgrep.dev/">فتح Semgrep ↗</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">🛡️</div>
+      <h3>فحص أمان المواقع</h3>
+      <p>مراجعة أمان المواقع التي تملكها أو لديك إذن بفحصها.</p>
+      <a href="https://www.zaproxy.org/">فتح OWASP ZAP ↗</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">💻</div>
+      <h3>بيئة البرمجة</h3>
+      <p>كتابة المشاريع وتعديل الملفات وتشغيل الأكواد.</p>
+      <a href="https://replit.com/">فتح Replit ↗</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">📁</div>
+      <h3>إدارة المشاريع</h3>
+      <p>حفظ الأكواد وإدارة نسخ مشاريعك البرمجية.</p>
+      <a href="https://github.com/">فتح GitHub ↗</a>
+    </div>
+  </div>
+</section>
+
+<section id="security">
+  <div class="section-title">
+    <h2>مركز مراجعة المواقع</h2>
+    <p>أدخل رابط موقع تملكه لتجهيز طلب مراجعة أمانه.</p>
+  </div>
+
+  <div class="lab">
+    <h3>🔐 مراجعة الموقع</h3>
+    <input id="site" type="url"
+      placeholder="https://example.com"
+      dir="ltr">
+    <button class="btn" onclick="reviewSite()">
+      تجهيز طلب المراجعة
+    </button>
+    <div id="result"></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-title">
+    <h2>عن المختبر</h2>
+    <p>
+      OSAMA AI LAB مشروع تعليمي لتطوير الويب
+      والاستفادة من الذكاء الاصطناعي في البرمجة
+      وتحسين أمان التطبيقات.
+    </p>
+  </div>
+</section>
+
+<footer>
+  OSAMA AI LAB © 2026
+  <br>
+  Built for learning and development.
+</footer>
+
+<script>
+function reviewSite(){
+  const input=document.getElementById("site");
+  const result=document.getElementById("result");
+
+  try{
+    const url=new URL(input.value);
+
+    if(!["http:","https:"].includes(url.protocol)){
+      throw new Error();
+    }
+
+    if(url.protocol!=="https:"){
+      result.textContent="تنبيه: الموقع لا يستخدم HTTPS.";
+    }else{
+      result.textContent=
+        "تم تجهيز الرابط: "+url.hostname+
+        " — هذا فحص أولي للرابط فقط، وليس فحصاً أمنياً فعلياً.";
+    }
+  }catch(e){
+    result.textContent="يرجى إدخال رابط صحيح يبدأ بـ https://";
+  }
+}
+</script>
+
+</body>
+</html>
